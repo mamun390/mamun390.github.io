@@ -65,12 +65,17 @@ button{font:inherit;font-size:17px;min-height:44px;padding:6px 16px;border:1px s
 button:hover{border-color:var(--teal)}
 button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
 .papers{list-style:none;margin:0;padding:0}
-.papers li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding-block:13px;border-top:1px solid var(--line)}
-.papers li[hidden]{display:none}
-.papers span{font-size:16px;font-weight:600;color:var(--teal);padding-top:1px}
-.papers li[data-t^=review] span{color:var(--soft)}
+.papers li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:28px;padding-block:20px;border-top:1px solid var(--line);align-items:center}
+.papers h3{font-size:19px}
 .papers p{margin:0}
-small{display:block;font-size:16px;color:var(--soft)}
+.logo{display:flex;flex-direction:column;align-items:center;gap:10px}
+.logo img{max-width:140px;max-height:58px}
+.papers em{font-style:normal;font-weight:700}
+.ok{color:var(--teal)}.rev{color:#9a4a0b}
+.q{display:inline-block;background:var(--teal);color:#fff;font-size:15px;line-height:1;padding:4px 7px;border-radius:4px}
+.pub{display:flex;align-items:center;gap:14px;margin-block:8px}
+.pub img{flex:none;max-width:120px;max-height:36px}
+.note{font-size:16px;color:var(--soft);margin:18px 0 0}
 
 .wheel{display:grid;grid-template-columns:240px minmax(0,1fr);gap:40px;align-items:center;margin-bottom:44px}
 .wheel img{border-radius:6px}
@@ -102,7 +107,9 @@ footer h2{color:#fff}
   .lead,.big{font-size:20px}
   .news li{grid-template-columns:minmax(0,1fr);gap:0;padding-left:26px}
   .news li::before{left:0}.news li:not(:last-child)::after{left:5px}
-  .papers li{grid-template-columns:minmax(0,1fr);gap:0}
+  .papers li{grid-template-columns:minmax(0,1fr);gap:12px}
+  .logo{flex-direction:row;justify-content:flex-start}.logo img{max-height:44px}
+  .pub{align-items:flex-start;flex-direction:column;gap:8px}
   .wheel{gap:22px}.wheel img{width:220px}.wheel p{font-size:18px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
