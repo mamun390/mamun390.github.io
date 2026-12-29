@@ -40,7 +40,12 @@ nav a:hover{color:var(--mint)}
 .hand circle{fill:var(--navy);stroke:var(--mint);stroke-width:5}
 
 .big{font-size:23px;line-height:1.45;max-width:850px;margin-bottom:34px}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.areas>div{display:grid;grid-template-columns:250px minmax(0,1fr);gap:36px;padding-block:26px;border-top:1px solid var(--line)}
+.areas>div:last-child{border-bottom:1px solid var(--line)}
+.areas h3{font-size:24px}
+.areas p{max-width:700px}
+.areas ul{margin:0;padding-left:20px;max-width:700px}
+.areas li{margin-bottom:8px}.areas li::marker{color:var(--teal)}
 .open{margin:24px 0 0;font-weight:600}
 
 .news{list-style:none;margin:0;padding:0;max-width:900px}
@@ -97,12 +102,13 @@ footer h2{color:#fff}
   nav{margin-inline:-8px}nav a{padding:11px 8px;font-size:16px}
   html{scroll-padding-top:100px}
   .hero .wrap{grid-template-columns:200px minmax(0,1fr)}.me{width:200px}
-  .three{grid-template-columns:1fr;gap:20px}
+  .areas>div{grid-template-columns:180px minmax(0,1fr);gap:24px}
   article{grid-template-columns:240px minmax(0,1fr);gap:24px}
 }
 @media(max-width:640px){
   body{font-size:17px}h2{font-size:29px}
   .hero .wrap,article,.wheel,.grid,.cols{grid-template-columns:minmax(0,1fr)}
+  .areas>div{grid-template-columns:minmax(0,1fr);gap:8px}
   .me{width:170px}.hand{height:360px;right:-120px;top:120px}
   .lead,.big{font-size:20px}
   .news li{grid-template-columns:minmax(0,1fr);gap:0;padding-left:26px}

@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://mamun390.github.io/#site", "url": "https://mamun390.github.io/", "name": "Md Abdullah Al Mamun", "alternateName": ["Abdullah Al Mamun", "mamun390"]}, {"@type": "ProfilePage", "url": "https://mamun390.github.io/", "name": "Md Abdullah Al Mamun", "isPartOf": {"@id": "https://mamun390.github.io/#site"}, "dateModified": "2026-12-29", "mainEntity": {"@type": "Person", "@id": "https://mamun390.github.io/#me", "name": "Md Abdullah Al Mamun", "givenName": "Md Abdullah Al", "familyName": "Mamun", "alternateName": ["Md. Abdullah Al Mamun", "Abdullah Al Mamun", "M. A. A. Mamun"], "url": "https://mamun390.github.io/", "image": "https://mamun390.github.io/assets/mamun.jpg", "description": "M.Sc. thesis student in Computer Science and Engineering at Jahangirnagar University, working on gesture recognition, assistive robotics and reliable machine learning.", "affiliation": {"@type": "CollegeOrUniversity", "name": "Jahangirnagar University", "url": "https://juniv.edu/"}, "knowsAbout": ["Hand gesture recognition", "Assistive robotics", "Computer vision", "Machine learning"], "sameAs": ["https://scholar.google.com/citations?user=fS3ZUQwAAAAJ", "https://github.com/mamun390", "https://orcid.org/0009-0009-6020-9918", "https://www.linkedin.com/in/mamun-jucse", "https://icsetepd67-juniv.org/team/abdullah-al-mamun/"]}}]}
 </script>
@@ -65,10 +65,40 @@
   <div class="wrap">
     <h2>Research</h2>
     <p class="big">I am a research team member on <a href="https://icsetepd67-juniv.org/">ICSETEP Sub-project D-67</a>, funded by ADB and UGC, which is building a gesture-controlled smart wheelchair for people with physical disabilities in Bangladesh.</p>
-    <div class="three">
-      <div><h3>Hand gesture recognition</h3><p>Finding hand landmarks in camera images and turning them into commands.</p></div>
-      <div><h3>Assistive robotics</h3><p>Touch-free wheelchair control for people who cannot use a joystick.</p></div>
-      <div><h3>Open datasets</h3><p>Public data for gesture recognition and for climate hazards in Bangladesh.</p></div>
+    <div class="areas">
+      <div>
+        <h3>Hand gesture recognition</h3>
+        <div>
+          <p>I work on how a computer reads a hand from an ordinary camera. A pose model marks 21 points on the hand: the wrist and four points on each finger. The distances and movements between those points then tell the system which gesture is being made.</p>
+          <p>The hard part is making this work for different people, viewing angles and lighting, and fast enough for live control.</p>
+          <ul>
+            <li>Co-authored a <a href="https://ecs.ju-journal.org/jujecs/article/view/69">YOLO26n hand-landmark study</a> trained on 26,768 images, with a mean average precision of 0.992 at 2.6 ms per image.</li>
+            <li>My M.Sc. thesis is also on hand gesture recognition, supervised by Prof. Dr. Md Abul Kalam Azad.</li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <h3>Assistive robotics</h3>
+        <div>
+          <p>Many people with limited hand strength or movement cannot use a joystick wheelchair. Our project team is building one that is driven by hand gestures, without touching any controls, and that is meant to be affordable in Bangladesh.</p>
+          <p>My part covers building the gesture dataset, choosing the recognition model and running it on the wheelchair's embedded hardware.</p>
+          <ul>
+            <li>Co-authored a <a href="https://doi.org/10.3390/technologies14070430">systematic review of 72 studies</a> comparing vision, sensor and muscle-signal control.</li>
+            <li>The review found clear gaps: little real-world testing, poor handling of hand tremors, and few gestures suited to local culture.</li>
+            <li>I also run robotics workshops and mentor new members as Chief Executive of the JU Robotics Club.</li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <h3>Open datasets</h3>
+        <div>
+          <p>Good research needs data that others can check and reuse. I help build and document public datasets, with a focus on data from Bangladesh, and both are free to use under a CC BY 4.0 licence.</p>
+          <ul>
+            <li><a href="https://doi.org/10.17632/wj25crzdbm.2">HandGesture-5G</a>: 2,653 photos of five gestures (open palm, fist, pointing up, L-sign and V-sign) from seven volunteers. It shows the front and back of the hand, from low light to very bright light.</li>
+            <li><a href="https://doi.org/10.5281/zenodo.24081262">BD-MetHazard</a>: daily weather data for Bangladesh from 1981 to 2025, with heat, cold and rainfall hazard indicators, district-level summaries and quality checks.</li>
+          </ul>
+        </div>
+      </div>
     </div>
     <p class="open">I am open to funded M.S., Ph.D. and research positions in machine learning, robotics and computer vision. <a href="mailto:mamun.jucse29@gmail.com">Email me</a></p>
   </div>
