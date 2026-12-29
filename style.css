@@ -40,6 +40,13 @@ nav a:hover{color:var(--mint)}
 .hand circle{fill:var(--navy);stroke:var(--mint);stroke-width:5}
 
 .big{font-size:23px;line-height:1.45;max-width:850px;margin-bottom:34px}
+.about-me{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;align-items:start}
+.about-me ul{margin:12px 0 0;padding-left:20px}.about-me li{margin-bottom:10px}.about-me li::marker{color:var(--teal)}
+.about-research{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px;align-items:start;margin-bottom:40px}
+.about-research aside{background:var(--tint);padding:24px;border-radius:6px}
+.about-research dl{margin:12px 0 0;font-size:17px;line-height:1.45}
+.about-research dt{font-weight:700}.about-research dd{margin:0 0 12px}
+.fund{display:flex;align-items:center;gap:22px;margin-top:18px}.fund img{height:52px;width:auto}
 .areas>div{display:grid;grid-template-columns:250px minmax(0,1fr);gap:36px;padding-block:26px;border-top:1px solid var(--line)}
 .areas>div:last-child{border-bottom:1px solid var(--line)}
 .areas h3{font-size:24px}
@@ -102,6 +109,8 @@ footer h2{color:#fff}
   nav{margin-inline:-8px}nav a{padding:11px 8px;font-size:16px}
   html{scroll-padding-top:100px}
   .hero .wrap{grid-template-columns:200px minmax(0,1fr)}.me{width:200px}
+  .about-me{grid-template-columns:minmax(0,1fr);gap:20px}
+  .about-research{grid-template-columns:minmax(0,1fr);gap:24px}
   .areas>div{grid-template-columns:180px minmax(0,1fr);gap:24px}
   article{grid-template-columns:240px minmax(0,1fr);gap:24px}
 }
